@@ -1,0 +1,29 @@
+Copyright (c) 2026 DJFio
+
+All rights reserved.
+
+This distribution contains compiled Multibridge binaries and the
+accompanying documentation. Source code is not included.
+
+Permission is granted to download these files and run the unmodified
+binaries for personal use.
+
+You may not copy, redistribute, modify, reverse engineer, decompile,
+or disassemble the binaries, except as this restriction is prohibited
+by applicable law, without prior written permission from the copyright
+holder.
+
+The names Avid, Artist Color, EuControl, DaVinci Resolve, Blackmagic
+Design, and Xbox belong to their respective owners. This software is
+not affiliated with those owners.
+
+Third-party components included in the binaries remain under their own
+licenses. See THIRD_PARTY_NOTICES.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES
+OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR
+OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR
+THE USE OR OTHER DEALINGS IN THE SOFTWARE.
