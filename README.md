@@ -6,6 +6,8 @@ The usual setup is an Avid Artist Color (formerly Euphonix MC Color) on the LAN,
 
 ![Multibridge widgets page with encoder labels, Mini panel screens, and Resolve panel buttons](screenshot.png)
 
+The Widgets page is convenient to drive from a touch device such as an iPad.
+
 ## What it is for
 
 Avid EuControl does not need to be installed. Multibridge talks to Artist Color directly: it finds the panel, reads its buttons, encoders, rings, and trackballs, and sends those events to Resolve. Labels and button lamps come back to the panel OLEDs.
@@ -21,6 +23,7 @@ An Xbox pad on macOS is an experiment: the same hub can map its buttons, sticks,
 - Advertise a native DaVinci Mini or Micro Color panel and speak Resolve’s panel protocol over UDP
 - Remap each physical control to a Resolve control or to another module
 - Serve a local web UI: widgets, module pages, live status, config download and upload
+- Drive the Widgets page from a touch device such as an iPad
 - Experimentally read a wired or Bluetooth Xbox pad on macOS
 
 ## Modules
@@ -51,7 +54,7 @@ chmod +x multibridge-darwin-arm64
 ./multibridge-darwin-arm64
 ```
 
-The console prints the page address. The default is [http://127.0.0.1:8421](http://127.0.0.1:8421).
+The console prints the page address. The default is [http://127.0.0.1:8421](http://127.0.0.1:8421). To open Widgets from an iPad on the same network, set Listen on the Hub page to an address the iPad can reach.
 
 Settings are stored in `~/.config/multibridge/config.json`. Optional flags: `-http ip:port`, `-config path`, `-v` for the message log.
 
